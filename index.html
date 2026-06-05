@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Χρυσό Μελίσσιο Μέλι</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header και Navigation Menu -->
+    <header>
+        <div class="logo">
+            <h1>Χρυσό Μελίσσιο Μέλι</h1>
+            <p>Φυσικά προϊόντα μέλισσας από τη Σάμο</p>
+        </div>
+
+        <nav>
+            <a href="#home">Αρχική</a>
+            <a href="#about">Σχετικά με εμάς</a>
+            <a href="#products">Προϊόντα</a>
+            <a href="#contact">Επικοινωνία</a>
+        </nav>
+    </header>
+
+    <!-- Αρχική Σελίδα / Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h2>Αυθεντικό Ελληνικό Μέλι</h2>
+            <p>
+                Η επιχείρηση «Χρυσό Μελίσσιο Μέλι» παράγει και διαθέτει
+                φυσικά προϊόντα μελιού υψηλής ποιότητας, με στόχο την
+                προώθησή τους στην ελληνική και ευρωπαϊκή αγορά.
+            </p>
+            <button onclick="showMessage()">Μάθετε περισσότερα</button>
+        </div>
+    </section>
+
+    <!-- Σχετικά με εμάς -->
+    <section id="about" class="section">
+        <h2>Σχετικά με εμάς</h2>
+        <p>
+            Η επιχείρηση εδρεύει στη Σάμο και συνεργάζεται με τοπικούς
+            μελισσοκόμους για την παραγωγή ποιοτικών προϊόντων. Στόχος μας
+            είναι η ανάδειξη της ελληνικής παράδοσης και η διάθεση φυσικών
+            προϊόντων στον καταναλωτή.
+        </p>
+        <p>
+            Μέσα από τη νέα ιστοσελίδα, οι πελάτες μπορούν να ενημερώνονται
+            για τα προϊόντα, τις ιδιότητές τους και τη φιλοσοφία της εταιρείας.
+        </p>
+    </section>
+
+    <!-- Προϊόντα -->
+    <section id="products" class="section products-section">
+        <h2>Τα Προϊόντα μας</h2>
+
+        <div class="products">
+            <div class="product-card">
+                <h3>Πευκόμελο</h3>
+                <p>
+                    Παραδοσιακό μέλι με ιδιαίτερη γεύση και άρωμα,
+                    ιδανικό για καθημερινή χρήση.
+                </p>
+            </div>
+
+            <div class="product-card">
+                <h3>Θυμαρίσιο Μέλι</h3>
+                <p>
+                    Μέλι υψηλής ποιότητας με έντονο άρωμα θυμαριού,
+                    κατάλληλο για όσους προτιμούν πιο δυνατή γεύση.
+                </p>
+            </div>
+
+            <div class="product-card">
+                <h3>Ανθόμελο</h3>
+                <p>
+                    Φυσικό μέλι από άνθη, με ήπια γεύση και ευχάριστο άρωμα.
+                </p>
+            </div>
+
+            <div class="product-card">
+                <h3>Βασιλικός Πολτός</h3>
+                <p>
+                    Προϊόν μέλισσας που προσφέρει διαφοροποίηση στη γκάμα
+                    προϊόντων της επιχείρησης.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Σελίδα Επικοινωνίας -->
+    <section id="contact" class="section contact-section">
+        <h2>Επικοινωνία</h2>
+        <p>
+            Για περισσότερες πληροφορίες σχετικά με τα προϊόντα μας,
+            μπορείτε να συμπληρώσετε την παρακάτω φόρμα επικοινωνίας.
+        </p>
+
+        <form onsubmit="return validateForm()">
+            <label for="name">Όνομα</label>
+            <input type="text" id="name" placeholder="Γράψτε το όνομά σας">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Γράψτε το email σας">
+
+            <label for="message">Μήνυμα</label>
+            <textarea id="message" placeholder="Γράψτε το μήνυμά σας"></textarea>
+
+            <button type="submit">Αποστολή</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Χρυσό Μελίσσιο Μέλι | Όλα τα δικαιώματα διατηρούνται</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
